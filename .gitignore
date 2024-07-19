@@ -1,0 +1,12 @@
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+*.class
+*.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+.idea/
+*.iml
+*.iws
+.DS_Store
+out/
