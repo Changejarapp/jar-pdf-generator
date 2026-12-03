@@ -18,6 +18,9 @@ management:
       exposure:
         include: health, info, metrics
   endpoint:
+    heapdump:
+      enabled: false
+      access: NONE
     health:
       show-details: always
   info:
